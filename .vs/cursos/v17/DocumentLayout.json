@@ -1,0 +1,266 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2213CB6A-6D6E-4382-8B06-39BEF0C22057}|cursos\\cursos.csproj|D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{2213CB6A-6D6E-4382-8B06-39BEF0C22057}|cursos\\cursos.csproj|solutionrelative:cursos\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2213CB6A-6D6E-4382-8B06-39BEF0C22057}|cursos\\cursos.csproj|D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\modulos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{2213CB6A-6D6E-4382-8B06-39BEF0C22057}|cursos\\cursos.csproj|solutionrelative:cursos\\modulos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2213CB6A-6D6E-4382-8B06-39BEF0C22057}|cursos\\cursos.csproj|D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{2213CB6A-6D6E-4382-8B06-39BEF0C22057}|cursos\\cursos.csproj|solutionrelative:cursos\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2213CB6A-6D6E-4382-8B06-39BEF0C22057}|cursos\\cursos.csproj|D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\about.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2213CB6A-6D6E-4382-8B06-39BEF0C22057}|cursos\\cursos.csproj|solutionrelative:cursos\\about.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2213CB6A-6D6E-4382-8B06-39BEF0C22057}|cursos\\cursos.csproj|d:\\sarahi \u2764\\septimo\\desarrollo y aplicaciones web\\1\\cursos_modulos\\cursos\\cursos\\modulos.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2213CB6A-6D6E-4382-8B06-39BEF0C22057}|cursos\\cursos.csproj|solutionrelative:cursos\\modulos.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2213CB6A-6D6E-4382-8B06-39BEF0C22057}|cursos\\cursos.csproj|D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{2213CB6A-6D6E-4382-8B06-39BEF0C22057}|cursos\\cursos.csproj|solutionrelative:cursos\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2213CB6A-6D6E-4382-8B06-39BEF0C22057}|cursos\\cursos.csproj|D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2213CB6A-6D6E-4382-8B06-39BEF0C22057}|cursos\\cursos.csproj|solutionrelative:cursos\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2213CB6A-6D6E-4382-8B06-39BEF0C22057}|cursos\\cursos.csproj|D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{2213CB6A-6D6E-4382-8B06-39BEF0C22057}|cursos\\cursos.csproj|solutionrelative:cursos\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2213CB6A-6D6E-4382-8B06-39BEF0C22057}|cursos\\cursos.csproj|D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\contact.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{2213CB6A-6D6E-4382-8B06-39BEF0C22057}|cursos\\cursos.csproj|solutionrelative:cursos\\contact.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2213CB6A-6D6E-4382-8B06-39BEF0C22057}|cursos\\cursos.csproj|D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{2213CB6A-6D6E-4382-8B06-39BEF0C22057}|cursos\\cursos.csproj|solutionrelative:cursos\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2213CB6A-6D6E-4382-8B06-39BEF0C22057}|cursos\\cursos.csproj|D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\web.release.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{2213CB6A-6D6E-4382-8B06-39BEF0C22057}|cursos\\cursos.csproj|solutionrelative:cursos\\web.release.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2213CB6A-6D6E-4382-8B06-39BEF0C22057}|cursos\\cursos.csproj|D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\site.mobile.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{2213CB6A-6D6E-4382-8B06-39BEF0C22057}|cursos\\cursos.csproj|solutionrelative:cursos\\site.mobile.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2213CB6A-6D6E-4382-8B06-39BEF0C22057}|cursos\\cursos.csproj|D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\web.debug.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{2213CB6A-6D6E-4382-8B06-39BEF0C22057}|cursos\\cursos.csproj|solutionrelative:cursos\\web.debug.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2213CB6A-6D6E-4382-8B06-39BEF0C22057}|cursos\\cursos.csproj|D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\site.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2213CB6A-6D6E-4382-8B06-39BEF0C22057}|cursos\\cursos.csproj|solutionrelative:cursos\\site.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2213CB6A-6D6E-4382-8B06-39BEF0C22057}|cursos\\cursos.csproj|D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\site.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2213CB6A-6D6E-4382-8B06-39BEF0C22057}|cursos\\cursos.csproj|solutionrelative:cursos\\site.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Modulos.aspx.cs",
+              "DocumentMoniker": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\Modulos.aspx.cs",
+              "RelativeDocumentMoniker": "cursos\\Modulos.aspx.cs",
+              "ToolTip": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\Modulos.aspx.cs",
+              "RelativeToolTip": "cursos\\Modulos.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOQAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T01:56:48.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Modulos.aspx",
+              "DocumentMoniker": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\Modulos.aspx",
+              "RelativeDocumentMoniker": "cursos\\Modulos.aspx",
+              "ToolTip": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\Modulos.aspx",
+              "RelativeToolTip": "cursos\\Modulos.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-04-27T01:56:33.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "About.aspx.cs",
+              "DocumentMoniker": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\About.aspx.cs",
+              "RelativeDocumentMoniker": "cursos\\About.aspx.cs",
+              "ToolTip": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\About.aspx.cs",
+              "RelativeToolTip": "cursos\\About.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T01:03:59.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "About.aspx",
+              "DocumentMoniker": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\About.aspx",
+              "RelativeDocumentMoniker": "cursos\\About.aspx",
+              "ToolTip": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\About.aspx",
+              "RelativeToolTip": "cursos\\About.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-04-24T19:52:11.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Contact.aspx",
+              "DocumentMoniker": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\Contact.aspx",
+              "RelativeDocumentMoniker": "cursos\\Contact.aspx",
+              "ToolTip": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\Contact.aspx",
+              "RelativeToolTip": "cursos\\Contact.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-04-24T19:51:19.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WebForm1.aspx",
+              "DocumentMoniker": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\WebForm1.aspx",
+              "RelativeDocumentMoniker": "cursos\\WebForm1.aspx",
+              "ToolTip": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\WebForm1.aspx",
+              "RelativeToolTip": "cursos\\WebForm1.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-04-24T19:50:53.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\Web.config",
+              "RelativeDocumentMoniker": "cursos\\Web.config",
+              "ToolTip": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\Web.config",
+              "RelativeToolTip": "cursos\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-04-27T01:13:46.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\Global.asax.cs",
+              "RelativeDocumentMoniker": "cursos\\Global.asax.cs",
+              "ToolTip": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\Global.asax.cs",
+              "RelativeToolTip": "cursos\\Global.asax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T00:31:00.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Site.Master",
+              "DocumentMoniker": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\Site.Master",
+              "RelativeDocumentMoniker": "cursos\\Site.Master",
+              "ToolTip": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\Site.Master",
+              "RelativeToolTip": "cursos\\Site.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-04-24T19:33:34.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\Default.aspx",
+              "RelativeDocumentMoniker": "cursos\\Default.aspx",
+              "ToolTip": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\Default.aspx",
+              "RelativeToolTip": "cursos\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-04-24T19:51:20.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Web.Release.config",
+              "DocumentMoniker": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\Web.Release.config",
+              "RelativeDocumentMoniker": "cursos\\Web.Release.config",
+              "ToolTip": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\Web.Release.config",
+              "RelativeToolTip": "cursos\\Web.Release.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-04-24T19:48:02.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Web.Debug.config",
+              "DocumentMoniker": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\Web.Debug.config",
+              "RelativeDocumentMoniker": "cursos\\Web.Debug.config",
+              "ToolTip": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\Web.Debug.config",
+              "RelativeToolTip": "cursos\\Web.Debug.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-04-24T19:48:00.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Site.Mobile.Master",
+              "DocumentMoniker": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\Site.Mobile.Master",
+              "RelativeDocumentMoniker": "cursos\\Site.Mobile.Master",
+              "ToolTip": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\Site.Mobile.Master",
+              "RelativeToolTip": "cursos\\Site.Mobile.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-04-24T19:51:14.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Site.Master.designer.cs",
+              "DocumentMoniker": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\Site.Master.designer.cs",
+              "RelativeDocumentMoniker": "cursos\\Site.Master.designer.cs",
+              "ToolTip": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\Site.Master.designer.cs",
+              "RelativeToolTip": "cursos\\Site.Master.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T19:47:38.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Site.Master.cs",
+              "DocumentMoniker": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\Site.Master.cs",
+              "RelativeDocumentMoniker": "cursos\\Site.Master.cs",
+              "ToolTip": "D:\\Sarahi \u2764\\Septimo\\DESARROLLO Y APLICACIONES WEB\\1\\cursos_modulos\\cursos\\cursos\\Site.Master.cs",
+              "RelativeToolTip": "cursos\\Site.Master.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T19:47:35.724Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
